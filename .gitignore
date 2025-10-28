@@ -1,0 +1,18 @@
+# Игнорим всё
+*
+# Разрешаем обход папок
+!*/
+# Разрешаем нужные типы файлов
+!*.cpp
+!*.hpp
+!*.h
+!*.c
+!*.cc
+!*.md
+!*.txt
+!*.png
+!CMakeLists.txt
+!Makefile
+!.clang-format
+!.editorconfig
+!.gitignore
